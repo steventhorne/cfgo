@@ -1,0 +1,214 @@
+{
+  "348142163c2e919449a0b2bee789603e": [
+    {
+      "content": "192.0.2.1",
+      "id": "d4e8a83ff5dd722f64baf29427c856e9",
+      "name": "decryptle.com",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "cryptle.pages.dev",
+      "id": "5a621050518626eb9649aea4e11d18b7",
+      "name": "www.decryptle.com",
+      "proxied": true,
+      "ttl": 1,
+      "type": "CNAME"
+    }
+  ],
+  "695112a10b65233a6a24f1cbb5d9824f": [
+    {
+      "content": "98.110.122.145",
+      "id": "818d95379b2fbfae884fa1402eea9c47",
+      "name": "beta.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.111.94",
+      "id": "e47a044562f02a7771e3c6b1695b7745",
+      "name": "books.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.111.94",
+      "id": "07e82101b625be14275604d5c27272d4",
+      "name": "games.sthorne.dev",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.111.94",
+      "id": "b40c2d1271dd19297db3991b7ba3d273",
+      "name": "game.sthorne.dev",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "3c6ed1a799c1f5a6908d34d4d2cc5843",
+      "name": "inv.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "7f2c3ad8a49e0329a68dec2ccfa50b84",
+      "name": "nextcloud.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "192.0.2.1",
+      "id": "adc337452e8998ba5f1b8fa863acbf04",
+      "name": "sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "2348515c01bbd10d0ae13796e3985583",
+      "name": "wireguard.sthorne.dev",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "cryptle.pages.dev",
+      "id": "75722a5aaa7fba25eed94e1a86487d9f",
+      "name": "cryptle.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "CNAME"
+    },
+    {
+      "content": "sthorne.pages.dev",
+      "id": "0e4c382dce35a69605460b5ffad15424",
+      "name": "www.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "CNAME"
+    }
+  ],
+  "9344769cc88caa2539cdc419b2bb4cbb": [
+    {
+      "content": "98.110.111.207",
+      "id": "7597c6780eee90851f6bb31af1ca62db",
+      "name": "steventhorne.net",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.111.207",
+      "id": "874e9a038867fa6cef329b5d31bc2b92",
+      "name": "www.steventhorne.net",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    }
+  ],
+  "b0c1dc78f07b26c71ab1111236e1df7c": [
+    {
+      "content": "98.110.122.145",
+      "id": "a03affa5f9307aacc04eba46c859ca7c",
+      "name": "beta.skyriver.app",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "9017293ccfdd0bb3a2715e34e148bc0d",
+      "name": "skyriver.app",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "260c5c93099eb106109cc0bcfd0444b8",
+      "name": "www.skyriver.app",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    }
+  ],
+  "cad834c5e97260f382ab3122b39b57b7": [
+    {
+      "content": "dirtbirdsweb.pages.dev",
+      "id": "09b7b5ab3071d287991d4228c23dc24a",
+      "name": "dirtbirds.games",
+      "proxied": true,
+      "ttl": 1,
+      "type": "CNAME"
+    },
+    {
+      "content": "dirtbirdsweb.pages.dev",
+      "id": "6c7b14f32732a95f0496b9676c56bfdb",
+      "name": "www.dirtbirds.games",
+      "proxied": true,
+      "ttl": 1,
+      "type": "CNAME"
+    }
+  ],
+  "d4e70cfd8c0f149b6c67b71eed00cc7b": [
+    {
+      "content": "198.185.159.144",
+      "id": "84b593ecf4c66c9650d4c5fbca21789b",
+      "name": "irinathorne.com",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "198.185.159.145",
+      "id": "7f1ad0f85e3ae7b3f224086af10dd971",
+      "name": "irinathorne.com",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "198.49.23.144",
+      "id": "4577354c5f7f4c20289cf637e51d8dc2",
+      "name": "irinathorne.com",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "198.49.23.145",
+      "id": "54c2a5ad263f3f251223a0c0a10147a4",
+      "name": "irinathorne.com",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "verify.squarespace.com",
+      "id": "9c6b6b9989eca8c9185bf399a7c20589",
+      "name": "czklsh627rgrf75cp79k.irinathorne.com",
+      "proxied": false,
+      "ttl": 1,
+      "type": "CNAME"
+    },
+    {
+      "content": "ext-cust.squarespace.com",
+      "id": "64a740bde9b689e6bf2bcce764be37e7",
+      "name": "www.irinathorne.com",
+      "proxied": false,
+      "ttl": 1,
+      "type": "CNAME"
+    }
+  ]
+}

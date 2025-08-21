@@ -1,0 +1,104 @@
+{
+  "695112a10b65233a6a24f1cbb5d9824f": [
+    {
+      "content": "98.110.122.145",
+      "id": "818d95379b2fbfae884fa1402eea9c47",
+      "name": "beta.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.111.94",
+      "id": "e47a044562f02a7771e3c6b1695b7745",
+      "name": "books.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.111.94",
+      "id": "07e82101b625be14275604d5c27272d4",
+      "name": "games.sthorne.dev",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.111.94",
+      "id": "b40c2d1271dd19297db3991b7ba3d273",
+      "name": "game.sthorne.dev",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "3c6ed1a799c1f5a6908d34d4d2cc5843",
+      "name": "inv.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "7f2c3ad8a49e0329a68dec2ccfa50b84",
+      "name": "nextcloud.sthorne.dev",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "2348515c01bbd10d0ae13796e3985583",
+      "name": "wireguard.sthorne.dev",
+      "proxied": false,
+      "ttl": 1,
+      "type": "A"
+    }
+  ],
+  "9344769cc88caa2539cdc419b2bb4cbb": [
+    {
+      "content": "98.110.111.207",
+      "id": "7597c6780eee90851f6bb31af1ca62db",
+      "name": "steventhorne.net",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.111.207",
+      "id": "874e9a038867fa6cef329b5d31bc2b92",
+      "name": "www.steventhorne.net",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    }
+  ],
+  "b0c1dc78f07b26c71ab1111236e1df7c": [
+    {
+      "content": "98.110.122.145",
+      "id": "a03affa5f9307aacc04eba46c859ca7c",
+      "name": "beta.skyriver.app",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "9017293ccfdd0bb3a2715e34e148bc0d",
+      "name": "skyriver.app",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    },
+    {
+      "content": "98.110.122.145",
+      "id": "260c5c93099eb106109cc0bcfd0444b8",
+      "name": "www.skyriver.app",
+      "proxied": true,
+      "ttl": 1,
+      "type": "A"
+    }
+  ]
+}
